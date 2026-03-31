@@ -1,0 +1,21 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary and coverage
+*.test
+*.out
+coverage.out
+
+# Dependency directories (optional)
+vendor/
+
+# Environment files
+.env
+
+# Uploaded files: keep folder, ignore contents
+uploads/*
+!uploads/.keep

@@ -1,0 +1,1 @@
+{"status":"success","message":"file uploaded successfully","file":"test-upload_1774978884843680000.jpg"}
